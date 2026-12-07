@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31919.166
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasyTurkishNews.Web", "src\EasyTurkishNews.Web\EasyTurkishNews.Web.csproj", "{2C5F1A80-BABF-4D53-AC38-7951ADFB178E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EasyTurkishNews.Tests", "tests\EasyTurkishNews.Tests\EasyTurkishNews.Tests.csproj", "{16B34AFC-E6DE-4C75-AEF5-7B3C529773D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C5F1A80-BABF-4D53-AC38-7951ADFB178E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C5F1A80-BABF-4D53-AC38-7951ADFB178E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C5F1A80-BABF-4D53-AC38-7951ADFB178E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C5F1A80-BABF-4D53-AC38-7951ADFB178E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16B34AFC-E6DE-4C75-AEF5-7B3C529773D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B34AFC-E6DE-4C75-AEF5-7B3C529773D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B34AFC-E6DE-4C75-AEF5-7B3C529773D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B34AFC-E6DE-4C75-AEF5-7B3C529773D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
